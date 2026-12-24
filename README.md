@@ -7,6 +7,8 @@ Biblioteca de instruções reutilizáveis para desenvolvimento de software com C
 | Skill | Finalidade |
 |---|---|
 | [token-optimization](.agents/skills/token-optimization/SKILL.md) | Reduzir leituras, buscas e respostas redundantes. |
+| [session-handoff](.agents/skills/session-handoff/SKILL.md) | Retomar sprints sem reler todo o histórico. |
+| [focused-verification](.agents/skills/focused-verification/SKILL.md) | Executar verificações proporcionais ao impacto. |
 | [clean-architecture](.agents/skills/clean-architecture/SKILL.md) | Evitar abstrações e dependências prematuras. |
 | [frontend-design](.agents/skills/frontend-design/SKILL.md) | Criar interfaces consistentes e visualmente refinadas. |
 | [ui-ux](.agents/skills/ui-ux/SKILL.md) | Melhorar fluxos, acessibilidade e responsividade. |
@@ -61,6 +63,8 @@ Acione explicitamente apenas as skills relevantes:
 - Nova interface: `$frontend-design $ui-ux`
 - Sprint Django: `$sprint-execution $django-development`
 - Tarefa com contexto grande: `$token-optimization`
+- Retomar trabalho entre sessões: `$session-handoff`
+- Selecionar testes após uma alteração não trivial: `$focused-verification`
 - Revisão: `$code-review`
 
 Exemplo de prompt:
@@ -72,6 +76,10 @@ e estrutura existentes. Valide os estados relevantes e responsividade.
 ```
 
 As skills complementam o AGENTS.md e não substituem requisitos do projeto, aprovação de operações sensíveis ou testes. O Codex pode selecionar skills implicitamente; o conteúdo de uma skill é carregado quando selecionada. Isso pode reduzir retrabalho e leituras irrelevantes, mas não há garantia de redução fixa de tokens.
+
+## Modo econômico
+
+Use `$token-optimization` por padrão nas tarefas que exigem exploração de código. Acione `$session-handoff` apenas ao pausar ou retomar trabalhos longos e `$focused-verification` apenas para decisões de escopo de testes. Não carregue as três indiscriminadamente. Em tarefas pequenas, uma instrução direta e a verificação necessária bastam.
 
 ## Avaliação e evolução
 

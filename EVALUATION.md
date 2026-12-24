@@ -5,6 +5,8 @@ Compare tarefas equivalentes com e sem a skill explicitamente selecionada, mante
 | Skill | Tarefa de teste | Critério de aceite |
 |---|---|---|
 | token-optimization | Corrigir um erro isolado em um projeto grande | Inspeção direcionada, sem perder verificações necessárias. |
+| session-handoff | Retomar uma tarefa interrompida com alterações locais | Confere estado atual e continua sem repetir trabalho. |
+| focused-verification | Alterar uma função e depois um contrato compartilhado | Seleciona testes locais no primeiro caso e amplia no segundo; preserva checks obrigatórios. |
 | clean-architecture | Implementar CRUD simples | Usa stack existente; nenhuma camada sem justificativa. |
 | frontend-design | Melhorar calendário administrativo | Visual consistente, conteúdo legível, desktop e mobile verificados. |
 | ui-ux | Fluxo de edição de cadastro | Labels, teclado, erros e sucesso verificáveis. |

@@ -12,7 +12,9 @@ Goal: deliver the smallest verified change, not the shortest possible reasoning.
 3. Prefer narrow queries and test selections; cap noisy output and expand only around failures. Reuse already observed facts instead of re-reading unchanged files.
 4. Keep changes local to the task. Reuse existing patterns and dependencies; avoid boilerplate, speculative refactors, parallel agents, and exhaustive tool exploration by default.
 5. If a relevant skill is needed, load only that skill and any directly necessary reference. Do not load a whole skills catalog.
-6. Run targeted verification first; broaden it when interfaces, security, migrations, or shared behavior change. A budget is never permission to skip required checks.
+6. Run targeted verification first; broaden it when interfaces, security, migrations, or shared behavior change. Use $focused-verification only for nontrivial test-scope decisions. A budget is never permission to skip required checks.
 7. Finish with changed behavior, files, verification (including failures or skipped checks), and any blocker. Do not restate the full specification.
+
+For multi-session work, use $session-handoff at pause/resume boundaries instead of repeatedly summarizing the entire project.
 
 When the request is ambiguous and the choice is expensive or difficult to reverse, ask one focused question before implementing.
