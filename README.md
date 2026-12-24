@@ -16,6 +16,16 @@ Biblioteca de instruções reutilizáveis para desenvolvimento de software com C
 | [git-workflow](.agents/skills/git-workflow/SKILL.md) | Organizar alterações, commits e PRs. |
 | [sprint-execution](.agents/skills/sprint-execution/SKILL.md) | Executar critérios de aceite sem ampliar escopo. |
 
+## Instalação pelo Codex (recomendada)
+
+No Codex CLI ou IDE, use a skill nativa `$skill-installer` e informe a URL da pasta da skill desejada neste repositório. Exemplo:
+
+```text
+$skill-installer instale https://github.com/wml-developer/codex-skills/tree/main/.agents/skills/frontend-design
+```
+
+Depois, confira `/skills`. Para Codex Cloud, mantenha as skills necessárias dentro de `.agents/skills/` do próprio repositório do projeto.
+
 ## Instalação local (Linux)
 
 Clone a biblioteca uma vez:
